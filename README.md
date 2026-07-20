@@ -1,4 +1,11 @@
-# Base44 Project
+# Mother.Up app - a one-stop shop to help Mums feel great after childbirth
+
+The app I wished I existed post-childbirth. Full write up [here](https://medium.com/@LuRoth_/mother-up-a-vibe-coded-app-to-help-mums-feel-great-after-childbirth-97105549de6e).
+
+<img width="772" height="395" alt="Screenshot 2026-07-20 at 09 21 56" src="https://github.com/user-attachments/assets/e87c4294-fb3d-449a-8efd-058472cf4f23" />
+
+
+# Run guide
 
 Use this repository to run and edit the app locally, then publish changes back through Base44.
 
