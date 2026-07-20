@@ -1,0 +1,58 @@
+{
+  "name": "FoodEntry",
+  "type": "object",
+  "properties": {
+    "meal_type": {
+      "type": "string",
+      "enum": [
+        "breakfast",
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "description": "Type of meal"
+    },
+    "food_description": {
+      "type": "string",
+      "description": "Description of the food"
+    },
+    "calories": {
+      "type": "number",
+      "description": "Calories in the food"
+    },
+    "protein": {
+      "type": "number",
+      "description": "Protein content in grams"
+    },
+    "carbs": {
+      "type": "number",
+      "description": "Carbohydrate content in grams"
+    },
+    "fat": {
+      "type": "number",
+      "description": "Fat content in grams"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "URL of food photo if provided"
+    },
+    "logged_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the food was consumed"
+    }
+  },
+  "required": [
+    "food_description",
+    "calories",
+    "logged_date"
+  ],
+  "rls": {
+    "read": {
+      "created_by": "{{user.email}}"
+    },
+    "write": {
+      "created_by": "{{user.email}}"
+    }
+  }
+}

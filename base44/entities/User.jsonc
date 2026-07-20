@@ -1,0 +1,50 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "baby_birth_date": {
+      "type": "string"
+    },
+    "delivery_type": {
+      "type": "string"
+    },
+    "is_breastfeeding": {
+      "type": "boolean"
+    },
+    "current_weight": {
+      "type": "number"
+    },
+    "goal_weight": {
+      "type": "number"
+    },
+    "height": {
+      "type": "number"
+    },
+    "breastfeeding_percentage": {
+      "type": "number"
+    },
+    "activity_level": {
+      "type": "string"
+    },
+    "health_goals": {
+      "type": "string"
+    },
+    "daily_calorie_target": {
+      "type": "number"
+    },
+    "onboarding_completed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "baby_birth_date",
+    "delivery_type",
+    "is_breastfeeding",
+    "current_weight",
+    "height",
+    "health_goals",
+    "daily_calorie_target",
+    "onboarding_completed",
+    "activity_level"
+  ]
+}

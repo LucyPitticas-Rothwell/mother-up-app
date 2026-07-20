@@ -1,0 +1,69 @@
+{
+  "name": "Exercise",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Exercise name"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "postnatal_recovery",
+        "pelvic_floor",
+        "c_section_recovery",
+        "strength",
+        "cardio",
+        "flexibility"
+      ],
+      "description": "Exercise category"
+    },
+    "difficulty_level": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "description": "Difficulty level"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "description": "Duration in minutes"
+    },
+    "equipment_needed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Equipment required"
+    },
+    "instructions": {
+      "type": "string",
+      "description": "Exercise instructions"
+    },
+    "video_url": {
+      "type": "string",
+      "description": "Video demonstration URL"
+    },
+    "suitable_from_weeks": {
+      "type": "number",
+      "description": "Suitable from how many weeks postpartum"
+    }
+  },
+  "required": [
+    "name",
+    "category",
+    "difficulty_level",
+    "duration_minutes",
+    "instructions"
+  ],
+  "rls": {
+    "read": {},
+    "write": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

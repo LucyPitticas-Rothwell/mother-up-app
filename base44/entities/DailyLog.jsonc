@@ -1,0 +1,57 @@
+{
+  "name": "DailyLog",
+  "type": "object",
+  "properties": {
+    "log_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of the log"
+    },
+    "total_calories_consumed": {
+      "type": "number",
+      "default": 0
+    },
+    "total_calories_burned": {
+      "type": "number",
+      "default": 0
+    },
+    "steps": {
+      "type": "number",
+      "default": 0
+    },
+    "baby_carrying_minutes": {
+      "type": "number",
+      "default": 0,
+      "description": "Minutes spent carrying baby during walks"
+    },
+    "breastfeeding_sessions": {
+      "type": "number",
+      "default": 0
+    },
+    "water_glasses": {
+      "type": "number",
+      "default": 0
+    },
+    "mood_score": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Daily mood score"
+    },
+    "weight": {
+      "type": "number",
+      "description": "Daily weight if logged"
+    }
+  },
+  "required": [
+    "log_date"
+  ],
+  "rls": {
+    "read": {
+      "created_by": "{{user.email}}"
+    },
+    "write": {
+      "created_by": "{{user.email}}"
+    }
+  }
+}

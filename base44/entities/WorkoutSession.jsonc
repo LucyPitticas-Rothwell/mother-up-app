@@ -1,0 +1,44 @@
+{
+  "name": "WorkoutSession",
+  "type": "object",
+  "properties": {
+    "exercise_id": {
+      "type": "string",
+      "description": "ID of the exercise performed"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "description": "Actual duration of workout"
+    },
+    "calories_burned": {
+      "type": "number",
+      "description": "Estimated calories burned"
+    },
+    "completed": {
+      "type": "boolean",
+      "default": true
+    },
+    "workout_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the workout was completed"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Optional workout notes"
+    }
+  },
+  "required": [
+    "exercise_id",
+    "duration_minutes",
+    "workout_date"
+  ],
+  "rls": {
+    "read": {
+      "created_by": "{{user.email}}"
+    },
+    "write": {
+      "created_by": "{{user.email}}"
+    }
+  }
+}
